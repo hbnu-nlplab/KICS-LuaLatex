@@ -1,0 +1,57 @@
+% Template: 한국통신학회 학술대회 논문작성 양식 (latex) - unofficial
+% Main sources
+% Edited by Seungjae Jeon and Cheoneum Park (Hanbat National University, NLPLAB)
+% Based on LuaLatex
+
+\documentclass[9pt]{kics} % for review
+\renewcommand{\thesection}{\Roman{section}} 
+\renewcommand{\thesubsection}{\thesection.\Roman{subsection}}
+
+\input{packages}
+\usepackage[utf8]{inputenc}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\renewcommand{\thefootnote}{\fnsymbol{footnote}}
+
+
+\title{논문 제목}
+
+\author{
+김한밭\footnotemark[1] \\
+국립한밭대학교 \\
+\footnotemark[1]hanbat@hanbat.ac.kr \\
+}
+
+\engtitle{\ \\
+Title
+}
+\engauthor{
+Hanbat Kim\footnotemark[1] \\
+Hanbat National University \\
+}
+
+\abstract{
+    요약을 작성하세요. 요약을 작성하세요. 요약을 작성하세요. 요약을 작성하세요.요약을 작성하세요. 요약을 작성하세요.요약을 작성하세요. 요약을 작성하세요.요약을 작성하세요. 요약을 작성하세요.요약을 작성하세요. 요약을 작성하세요.요약을 작성하세요. 요약을 작성하세요.요약을 작성하세요. 요약을 작성하세요.요약을 작성하세요. 요약을 작성하세요.요약을 작성하세요. 요약을 작성하세요.요약을 작성하세요. 요약을 작성하세요.요약을 작성하세요. 요약을 작성하세요.
+}
+
+\begin{document}
+
+\maketitle
+\footnotetext[1]{교신 저자}
+
+\section{서 론}
+\noindent
+서론을 입력하세요 서론을 입력하세요 서론을 입력하세요 서론을 입력하세요 서론을 입력하세요 서론을 입력하세요 서론을 입력하세요 서론을 입력하세요 서론을 입력하세요 서론을 입력하세요 서론을 입력하세요 서론을 입력하세요 서론을 입력하세요 서론을 입력하세요 서론을 입력하세요 서론을 입력하세요 
+서론을 입력하세요 서론을 입력하세요 서론을 입력하세요 서론을 입력하세요 서론을 입력하세요 서론을 입력하세요 서론을 입력하세요 서론을 입력하세요 서론을 입력하세요 서론을 입력하세요 서론을 입력하세요 
+서론을 입력하세요 서론을 입력하세요 서론을 입력하세요 ~\cite{walster1966}
+
+\vspace*{\baselineskip}
+\renewcommand{\refname}{}
+\begin{center}
+  \textbf{참 고 문 헌}
+\end{center}
+\vspace{-30pt}
+\bibliographystyle{ieeetr}
+\bibliography{references}
+
+\end{document}
